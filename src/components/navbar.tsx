@@ -105,7 +105,7 @@ const Navbar = () => {
             {/* Logo en mobile */}
             <div className="flex items-center justify-center gap-3 mb-4 pb-4 border-b border-[#B8C5D6]/50">
               <img 
-                src="/images/aeromind-logo.png" 
+                src="/images/aeromind_logo.png" 
                 alt="AeroMind" 
                 className="h-12 w-auto object-contain" 
               />
