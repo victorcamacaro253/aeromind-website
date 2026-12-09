@@ -1,0 +1,526 @@
+{
+  "aeroMind": {
+    "es": {
+      "hero": {
+        "badge": "Optimización Aeroportuaria de Nivel Empresarial",
+        "title": "La mente inteligente que",
+        "highlight": "optimiza tus puertas",
+        "subtitle": "Resolvemos el Problema Dinámico de Asignación de Puertas (DGAP). Asigna 76 vuelos a 22 puertas en <10 segundos con 94.7% de eficiencia, combinando OR-Tools, ML predictivo y embarque biométrico bajo estándares IATA y EUROCONTROL.",
+        "ctaPrimary": "Ver Demo en Vivo",
+        "ctaSecondary": "Explorar Arquitectura"
+      },
+      "critical_challenges": {
+        "title": "El Desafío de las Operaciones Aeroportuarias",
+        "subtitle": "Detrás de cada despegue hay una orquesta de decisiones que los sistemas tradicionales no pueden resolver a tiempo.",
+        "items": [
+          {
+            "question": "¿Cómo asigno cientos de vuelos a puertas minimizando conflictos?",
+            "solution": "Motor OR-Tools CP-SAT multi-objetivo",
+            "impact": "76 vuelos optimizados en <10s (vs 60 min manual)"
+          },
+          {
+            "question": "¿Cómo predigo retrasos antes de que generen un efecto dominó?",
+            "solution": "ML predictivo con buffers dinámicos",
+            "impact": "-40% de retrasos en cascada"
+          },
+          {
+            "question": "¿Cómo minimizo el tiempo de rodaje (taxi) para ahorrar combustible?",
+            "solution": "Predicción ML de taxi time por pista y terminal",
+            "impact": "10.2 min ahorrados por vuelo"
+          },
+          {
+            "question": "¿Cómo reacciono ante contingencias (cierre de terminal, clima)?",
+            "solution": "Simulador What-If en tiempo real",
+            "impact": "72 vuelos reasignados automáticamente en 10s"
+          },
+          {
+            "question": "¿Cómo acelero el embarque sin comprometer la seguridad?",
+            "solution": "Biometría facial 1:1 (InsightFace ArcFace)",
+            "impact": "<1s por pasajero, FAR 0%"
+          },
+          {
+            "question": "¿Cómo unifico datos fragmentados de múltiples sistemas?",
+            "solution": "Adaptador OpenSky + A-CDM + Fallback Mock",
+            "impact": "Operación unificada en tiempo real"
+          },
+          {
+            "question": "¿Cómo reduzco costos sin sacrificar eficiencia?",
+            "solution": "Arquitectura open-source + estándares IATA",
+            "impact": "<$5,000/año vs $500K+ de soluciones comerciales"
+          }
+        ]
+      },
+      "system_pillars": {
+        "title": "Los 4 Motores de AeroMind",
+        "subtitle": "Una arquitectura modular diseñada para cubrir todo el ciclo de decisión aeroportuaria.",
+        "items": [
+          {
+            "icon": "Brain",
+            "title": "Optimización Combinatoria",
+            "desc": "Google OR-Tools resuelve el DGAP considerando restricciones hard (tamaño de aeronave, solapamiento) y soft (preferencias de aerolínea, conexiones).",
+            "metric": "<10s de cómputo"
+          },
+          {
+            "icon": "Activity",
+            "title": "Inteligencia Predictiva (ML)",
+            "desc": "Modelos Random Forest que anticipan riesgos de retraso y estiman tiempos de rodaje (taxi time) para ajustar buffers dinámicamente.",
+            "metric": "94.7% de precisión"
+          },
+          {
+            "icon": "ScanFace",
+            "title": "Embarque Biométrico",
+            "desc": "Verificación facial 1:1 en el borde (edge). Galerías aisladas por vuelo, procesadas en RAM y destruidas post-vuelo (GDPR compliant).",
+            "metric": "FAR 0% / FRR <5%"
+          },
+          {
+            "icon": "Zap",
+            "title": "Simulador What-If",
+            "desc": "Motor de contingencias para probar escenarios (cierres de puertas, picos de demanda) y ver el impacto exacto antes de implementarlos.",
+            "metric": "Respuesta en 10s"
+          }
+        ]
+      },
+      "performance_metrics": {
+        "title": "El Impacto en Números",
+        "subtitle": "Métricas validadas en pruebas reales con el dataset de DFW y operaciones en vivo.",
+        "items": [
+          {
+            "value": "94.7%",
+            "label": "Eficiencia de Terminal",
+            "sub": "Preferencia de aerolínea (vs 70-80% industria)"
+          },
+          {
+            "value": "9.83s",
+            "label": "Tiempo de Optimización",
+            "sub": "Para 76 vuelos y 22 puertas"
+          },
+          {
+            "value": "10.2m",
+            "label": "Ahorro de Rodaje",
+            "sub": "Minutos ahorrados por vuelo (vs peor caso)"
+          },
+          {
+            "value": "0%",
+            "label": "FAR Biométrico",
+            "sub": "Falsas aceptaciones en 50 pruebas"
+          }
+        ]
+      },
+      "stakeholder_value": {
+        "title": "Valor para Cada Stakeholder",
+        "subtitle": "AeroMind no es solo software; es una ventaja competitiva para todo el ecosistema aeroportuario.",
+        "items": [
+          {
+            "icon": "Briefcase",
+            "role": "Directores de Operaciones (COO)",
+            "desc": "Visibilidad total y control absoluto sobre el patio de aeronaves.",
+            "benefits": [
+              "Respuesta a contingencias en 10 segundos, no en horas.",
+              "Reducción del 40% en retrasos en cascada.",
+              "Cumplimiento automático de estándares EUROCONTROL A-CDM."
+            ]
+          },
+          {
+            "icon": "DollarSign",
+            "role": "Directores Financieros (CFO)",
+            "desc": "ROI calculable y reducción drástica de costos operativos.",
+            "benefits": [
+              "Ahorro de ~$15,500 USD/día en combustible.",
+              "Costo total < $5,000/año vs $500K+ de soluciones propietarias.",
+              "Payback en semanas, no en años."
+            ]
+          },
+          {
+            "icon": "Monitor",
+            "role": "Gerentes de TI Aeroportuaria",
+            "desc": "Arquitectura moderna, abierta y sin vendor lock-in.",
+            "benefits": [
+              "Integración Plug & Play vía estándares IATA AIDX y CUPPS.",
+              "Código open-source, auditado y con tests unitarios.",
+              "Degradación elegante: fallback a datos mock si fallan APIs."
+            ]
+          },
+          {
+            "icon": "Users",
+            "role": "Aerolíneas y Pasajeros",
+            "desc": "Una experiencia fluida, predecible y segura.",
+            "benefits": [
+              "94.7% de probabilidad de estar en la terminal preferida.",
+              "Embarque biométrico en <1 segundo sin documentos físicos.",
+              "Menos conexiones perdidas gracias a la optimización de buffers."
+            ]
+          }
+        ]
+      },
+      "data_flow": {
+        "title": "Integración con Tu Ecosistema",
+        "subtitle": "Diseñado para interoperar con los sistemas que ya gestionan tu aeropuerto, sin fricción.",
+        "steps": [
+          {
+            "icon": "Satellite",
+            "title": "1. Ingesta en Tiempo Real",
+            "desc": "OpenSky Network (ADS-B) y AviationStack alimentan el sistema con datos de vuelos en vivo."
+          },
+          {
+            "icon": "Brain",
+            "title": "2. Enriquecimiento ML",
+            "desc": "Los datos se procesan para predecir riesgos de retraso y tiempos de rodaje (taxi time)."
+          },
+          {
+            "icon": "Cpu",
+            "title": "3. Optimización OR-Tools",
+            "desc": "El solver asigna puertas óptimas en <10s, calculando A-CDM (AIBT/MTTT/TOBT)."
+          },
+          {
+            "icon": "Monitor",
+            "title": "4. Visualización y Acción",
+            "desc": "El Dashboard de Torre de Control muestra la operación, y las puertas ejecutan el embarque biométrico."
+          }
+        ]
+      },
+      "what_if_demo": {
+        "title": "Planificación de Contingencias",
+        "subtitle": "No adivines. Simula.",
+        "scenario_title": "Escenario: Cierre de Emergencia de Terminal A",
+        "scenario_desc": "La Terminal A (ej. American Airlines) cierra inesperadamente. 40+ vuelos quedan sin puerta asignada.",
+        "results": [
+          { "value": "72", "label": "Vuelos reasignados" },
+          { "value": "10.06s", "label": "Tiempo de recálculo" },
+          { "value": "-84.2%", "label": "Impacto en preferencia" },
+          { "value": "0", "label": "Vuelos rechazados" }
+        ]
+      },
+      "compliance": {
+        "title": "Cumplimiento de Estándares de la Industria",
+        "subtitle": "Construido desde el día uno para cumplir con las normativas globales más exigentes.",
+        "items": [
+          { "standard": "IATA AIDX", "desc": "Intercambio de información aeroportuaria." },
+          { "standard": "EUROCONTROL A-CDM", "desc": "Toma de decisiones colaborativa (AIBT/MTTT/TOBT)." },
+          { "standard": "ISO/IEC 19794-5", "desc": "Formato de datos biométricos faciales." },
+          { "standard": "FAA SWIM", "desc": "Gestión de información a nivel de sistema (ADS-B)." }
+        ]
+      },
+      "market_comparison": {
+        "title": "AeroMind vs. Soluciones Tradicionales",
+        "subtitle": "Por qué los aeropuertos modernos migran a arquitecturas abiertas e inteligentes.",
+        "items": [
+          {
+            "feature": "Tiempo de optimización",
+            "competitor": "30-60 min (Manual)",
+            "aeromind": "<10s (Automático)"
+          },
+          {
+            "feature": "Eficiencia de asignación",
+            "competitor": "70-80%",
+            "aeromind": "94.7%"
+          },
+          {
+            "feature": "Predicción de retrasos",
+            "competitor": "Reactivo (Post-facto)",
+            "aeromind": "Proactivo (ML Predictivo)"
+          },
+          {
+            "feature": "Embarque",
+            "competitor": "15-30s/pasajero (Manual)",
+            "aeromind": "<1s/pasajero (Biometría)"
+          },
+          {
+            "feature": "Costo anual de licencia",
+            "competitor": "$500K - $2M",
+            "aeromind": "< $5,000 (Open Source)"
+          }
+        ]
+      },
+      "cta": {
+        "title": "¿Listo para modernizar tu aeropuerto?",
+        "description": "Desde la optimización combinatoria hasta el embarque biométrico. Democratizamos la tecnología aeroportuaria de clase mundial.",
+        "btnGithub": "Ver Código en GitHub",
+        "btnDocs": "Documentación de Arquitectura",
+        "btnContact": "Contáctame",
+        "trustText": "¿Tienes preguntas sobre la integración con tu AODB o quieres una demo personalizada? Escríbeme directamente."
+      },
+      "footer": {
+        "brandName": "AeroMind",
+        "brandTagline": "Intelligent Airport Flow System",
+        "mission": "Sistema de referencia para gestión inteligente de operaciones aeroportuarias, combinando optimización, ML y biometría bajo estándares abiertos.",
+        "sustainabilityBadge": "Open Source · IATA/EUROCONTROL Compliant",
+        "navTitle": "Explorar",
+        "navHome": "Inicio",
+        "navArchitecture": "Arquitectura",
+        "navDocs": "Documentación IA/ML",
+        "resourcesTitle": "Recursos",
+        "resourceDocs": "Documentación Técnica",
+        "resourceAIBreakdown": "Desglose de IA",
+        "connectTitle": "Conecta",
+        "locationPrefix": "Desarrollado por",
+        "locationCity": "Victor Camacaro",
+        "locationSuffix": "Ingeniería de Software e IA aplicada a la aviación",
+        "email": "victorcamacaro253@gmail.com",
+        "copyright": "© {year} Victor Camacaro. Todos los derechos reservados.",
+        "devNotePrefix": "Construido con",
+        "devNoteSuffix": "Python, OR-Tools, Streamlit, InsightFace y OpenSky"
+      }
+    },
+    "en": {
+      "hero": {
+        "badge": "Enterprise-Grade Airport Optimization",
+        "title": "The intelligent mind that",
+        "highlight": "optimizes your gates",
+        "subtitle": "We solve the Dynamic Gate Assignment Problem (DGAP). Assigns 76 flights to 22 gates in <10s with 94.7% efficiency, combining OR-Tools, predictive ML, and biometric boarding under IATA and EUROCONTROL standards.",
+        "ctaPrimary": "View Live Demo",
+        "ctaSecondary": "Explore Architecture"
+      },
+      "critical_challenges": {
+        "title": "The Airport Operations Challenge",
+        "subtitle": "Behind every takeoff is an orchestra of decisions that traditional systems cannot solve in time.",
+        "items": [
+          {
+            "question": "How do I assign hundreds of flights to gates minimizing conflicts?",
+            "solution": "OR-Tools CP-SAT multi-objective engine",
+            "impact": "76 flights optimized in <10s (vs 60 min manual)"
+          },
+          {
+            "question": "How do I predict delays before they create a domino effect?",
+            "solution": "Predictive ML with dynamic buffers",
+            "impact": "-40% cascade delays"
+          },
+          {
+            "question": "How do I minimize taxi time to save fuel?",
+            "solution": "ML taxi time prediction by runway and terminal",
+            "impact": "10.2 min saved per flight"
+          },
+          {
+            "question": "How do I react to contingencies (terminal closure, weather)?",
+            "solution": "Real-time What-If Simulator",
+            "impact": "72 flights reassigned automatically in 10s"
+          },
+          {
+            "question": "How do I accelerate boarding without compromising security?",
+            "solution": "1:1 Facial Biometrics (InsightFace ArcFace)",
+            "impact": "<1s per passenger, 0% FAR"
+          },
+          {
+            "question": "How do I unify fragmented data from multiple systems?",
+            "solution": "OpenSky Adapter + A-CDM + Mock Fallback",
+            "impact": "Unified real-time operations"
+          },
+          {
+            "question": "How do I reduce costs without sacrificing efficiency?",
+            "solution": "Open-source architecture + IATA standards",
+            "impact": "<$5k/year vs $500k+ commercial solutions"
+          }
+        ]
+      },
+      "system_pillars": {
+        "title": "The 4 Engines of AeroMind",
+        "subtitle": "A modular architecture designed to cover the entire airport decision cycle.",
+        "items": [
+          {
+            "icon": "Brain",
+            "title": "Combinatorial Optimization",
+            "desc": "Google OR-Tools solves the DGAP considering hard constraints (aircraft size, overlap) and soft constraints (airline preferences, connections).",
+            "metric": "<10s compute time"
+          },
+          {
+            "icon": "Activity",
+            "title": "Predictive Intelligence (ML)",
+            "desc": "Random Forest models that anticipate delay risks and estimate taxi times to dynamically adjust buffers.",
+            "metric": "94.7% accuracy"
+          },
+          {
+            "icon": "ScanFace",
+            "title": "Biometric Boarding",
+            "desc": "Edge 1:1 facial verification. Flight-isolated galleries, processed in RAM, and destroyed post-flight (GDPR compliant).",
+            "metric": "0% FAR / <5% FRR"
+          },
+          {
+            "icon": "Zap",
+            "title": "What-If Simulator",
+            "desc": "Contingency engine to test scenarios (gate closures, demand spikes) and see the exact impact before implementing them.",
+            "metric": "10s response"
+          }
+        ]
+      },
+      "performance_metrics": {
+        "title": "The Impact in Numbers",
+        "subtitle": "Metrics validated in real tests with the DFW dataset and live operations.",
+        "items": [
+          {
+            "value": "94.7%",
+            "label": "Terminal Efficiency",
+            "sub": "Airline preference (vs 70-80% industry)"
+          },
+          {
+            "value": "9.83s",
+            "label": "Optimization Time",
+            "sub": "For 76 flights and 22 gates"
+          },
+          {
+            "value": "10.2m",
+            "label": "Taxi Time Saved",
+            "sub": "Minutes saved per flight (vs worst case)"
+          },
+          {
+            "value": "0%",
+            "label": "Biometric FAR",
+            "sub": "False acceptances in 50 tests"
+          }
+        ]
+      },
+      "stakeholder_value": {
+        "title": "Value for Every Stakeholder",
+        "subtitle": "AeroMind is not just software; it's a competitive advantage for the entire airport ecosystem.",
+        "items": [
+          {
+            "icon": "Briefcase",
+            "role": "Operations Directors (COO)",
+            "desc": "Total visibility and absolute control over the aircraft apron.",
+            "benefits": [
+              "Contingency response in 10 seconds, not hours.",
+              "40% reduction in cascade delays.",
+              "Automatic compliance with EUROCONTROL A-CDM standards."
+            ]
+          },
+          {
+            "icon": "DollarSign",
+            "role": "Financial Directors (CFO)",
+            "desc": "Calculable ROI and drastic reduction in operational costs.",
+            "benefits": [
+              "Savings of ~$15,500 USD/day in fuel.",
+              "Total cost < $5,000/year vs $500k+ for proprietary solutions.",
+              "Payback in weeks, not years."
+            ]
+          },
+          {
+            "icon": "Monitor",
+            "role": "Airport IT Managers",
+            "desc": "Modern, open architecture with zero vendor lock-in.",
+            "benefits": [
+              "Plug & Play integration via IATA AIDX and CUPPS standards.",
+              "Open-source, audited code with unit tests.",
+              "Elegant degradation: fallback to mock data if external APIs fail."
+            ]
+          },
+          {
+            "icon": "Users",
+            "role": "Airlines and Passengers",
+            "desc": "A fluid, predictable, and secure experience.",
+            "benefits": [
+              "94.7% probability of being at the preferred terminal.",
+              "Biometric boarding in <1 second without physical documents.",
+              "Fewer missed connections thanks to buffer optimization."
+            ]
+          }
+        ]
+      },
+      "data_flow": {
+        "title": "Integration with Your Ecosystem",
+        "subtitle": "Designed to interoperate with the systems already managing your airport, without friction.",
+        "steps": [
+          {
+            "icon": "Satellite",
+            "title": "1. Real-Time Ingestion",
+            "desc": "OpenSky Network (ADS-B) and AviationStack feed the system with live flight data."
+          },
+          {
+            "icon": "Brain",
+            "title": "2. ML Enrichment",
+            "desc": "Data is processed to predict delay risks and estimate taxi times."
+          },
+          {
+            "icon": "Cpu",
+            "title": "3. OR-Tools Optimization",
+            "desc": "The solver assigns optimal gates in <10s, calculating A-CDM (AIBT/MTTT/TOBT)."
+          },
+          {
+            "icon": "Monitor",
+            "title": "4. Visualization & Action",
+            "desc": "The Control Tower Dashboard displays operations, and gates execute biometric boarding."
+          }
+        ]
+      },
+      "what_if_demo": {
+        "title": "Contingency Planning",
+        "subtitle": "Don't guess. Simulate.",
+        "scenario_title": "Scenario: Emergency Closure of Terminal A",
+        "scenario_desc": "Terminal A (e.g., American Airlines) closes unexpectedly. 40+ flights are left without an assigned gate.",
+        "results": [
+          { "value": "72", "label": "Flights reassigned" },
+          { "value": "10.06s", "label": "Recalculation time" },
+          { "value": "-84.2%", "label": "Preference impact" },
+          { "value": "0", "label": "Rejected flights" }
+        ]
+      },
+      "compliance": {
+        "title": "Industry Standard Compliance",
+        "subtitle": "Built from day one to comply with the most demanding global regulations.",
+        "items": [
+          { "standard": "IATA AIDX", "desc": "Airport information data exchange." },
+          { "standard": "EUROCONTROL A-CDM", "desc": "Airport collaborative decision making (AIBT/MTTT/TOBT)." },
+          { "standard": "ISO/IEC 19794-5", "desc": "Biometric facial data format." },
+          { "standard": "FAA SWIM", "desc": "System wide information management (ADS-B)." }
+        ]
+      },
+      "market_comparison": {
+        "title": "AeroMind vs. Traditional Solutions",
+        "subtitle": "Why modern airports are migrating to open, intelligent architectures.",
+        "items": [
+          {
+            "feature": "Optimization time",
+            "competitor": "30-60 min (Manual)",
+            "aeromind": "<10s (Automated)"
+          },
+          {
+            "feature": "Assignment efficiency",
+            "competitor": "70-80%",
+            "aeromind": "94.7%"
+          },
+          {
+            "feature": "Delay prediction",
+            "competitor": "Reactive (Post-facto)",
+            "aeromind": "Proactive (Predictive ML)"
+          },
+          {
+            "feature": "Boarding",
+            "competitor": "15-30s/passenger (Manual)",
+            "aeromind": "<1s/passenger (Biometric)"
+          },
+          {
+            "feature": "Annual licensing cost",
+            "competitor": "$500K - $2M",
+            "aeromind": "< $5,000 (Open Source)"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready to modernize your airport?",
+        "description": "From combinatorial optimization to biometric boarding. We democratize world-class airport technology.",
+        "btnGithub": "View Code on GitHub",
+        "btnDocs": "Architecture Documentation",
+        "btnContact": "Contact Me",
+        "trustText": "Have questions about integrating with your AODB or want a custom demo? Write to me directly."
+      },
+      "footer": {
+        "brandName": "AeroMind",
+        "brandTagline": "Intelligent Airport Flow System",
+        "mission": "Reference system for intelligent airport operations management, combining optimization, ML, and biometrics under open standards.",
+        "sustainabilityBadge": "Open Source · IATA/EUROCONTROL Compliant",
+        "navTitle": "Explore",
+        "navHome": "Home",
+        "navArchitecture": "Architecture",
+        "navDocs": "IA/ML Documentation",
+        "resourcesTitle": "Resources",
+        "resourceDocs": "Technical Documentation",
+        "resourceAIBreakdown": "AI Breakdown",
+        "connectTitle": "Connect",
+        "locationPrefix": "Developed by",
+        "locationCity": "Victor Camacaro",
+        "locationSuffix": "Software Engineering & AI applied to aviation",
+        "email": "victorcamacaro253@gmail.com",
+        "copyright": "© {year} Victor Camacaro. All rights reserved.",
+        "devNotePrefix": "Built with",
+        "devNoteSuffix": "Python, OR-Tools, Streamlit, InsightFace, and OpenSky"
+      }
+    }
+  }
+}
